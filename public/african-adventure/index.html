@@ -32,41 +32,43 @@
 
 
     <section class="card">
-      <div class="card"></div>
-      <form action="Lions.html">
-        <input type="image" src="lion.jpg" alt="A lion laying underneath a tree in a grassy area." width="600"
-          height="600">
-      </form>
+      <a href="Lions.html">
+        <img src="lion.jpg" alt="A lion laying underneath a tree in a grassy area." width="600" height="600">
+      </a>
+    </section>
 
-      <div class="card"></div>
-      <form action="Elephants.html">
-        <input type="image" src="elephant.jpg"
+    <section class="card">
+      <a href="Elephants.html">
+        <img src="elephant.jpg"
           alt="An African elephant following another younger elephant in a tall grassy area during the day." width="600"
           height="600">
-      </form>
+      </a>
+    </section>
 
-      <div class="card"></div>
-      <form action="Cheetahs.html">
-        <input type="image" src="cheetah.jpg" alt="A close up shot of a cheetah facing the camera." width="600"
+    <section class="card">
+      <a href="Cheetahs.html">
+        <img src="cheetah.jpg" alt="A close up shot of a cheetah facing the camera." width="600" height="600">
+      </a>
+    </section>
+
+    <section class="card">
+      <a href="Rhinos.html">
+        <img src="rhino.jpg" alt="A medium shot of a rhino standing in a dry grassy area during the day." width="600"
           height="600">
-      </form>
+      </a>
+    </section>
 
-      <div class="card"></div>
-      <form action="Rhinos.html">
-        <input type="image" src="rhino.jpg" alt="A medium shot of a rhino standing in a dry grassy area during the day."
-          width="600" height="600">
-      </form>
+    <section class="card">
+      <a href="Giraffes.html">
+        <img src="giraffe.jpg" alt="a giraffe walking across the land during the day" width="600" height="600">
+      </a>
+    </section>
 
-      <div class="card"></div>
-      <form action="Giraffes.html">
-        <input type="image" src="giraffe.jpg" alt="a giraffe walking across the land during the day" width="600"
-          height="600">
-      </form>
-
-      <div class="card"></div>
-      <form action="Addax.html">
-        <input type="image" src="addax.jpg" alt="an addax with it's head low to the ground" width="600" height="600">
-      </form>
+    <section class="card">
+      <a href="Addax.html">
+        <img src="addax.jpg" alt="an addax with it's head low to the ground" width="600" height="600">
+      </a>
+    </section>
   </main>
 </body>
 <style>
@@ -99,17 +101,17 @@
     background-color: #FFF0C2;
   }
 
-  .card {
+  .card a {
     transition: 0.3s;
-    width: 40%;
+    display: inline-block;
+    /* width: 40%; */
   }
 
-  .card:hover {
-    box-shadow: 0 8px 16px 0 rgba(255, 255, 255, 0.2);
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  .card a:hover {
+    /* box-shadow: 0 8px 16px rgba(255, 255, 255, 0.2); */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
   }
-  /*box-shadow extends past the images*/
-  
+
   .container {
     padding: 2px 16px;
   }
@@ -163,5 +165,4 @@
     }
   }
 </style>
-
 </html>
