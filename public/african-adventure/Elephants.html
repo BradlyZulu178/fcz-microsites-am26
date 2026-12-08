@@ -8,14 +8,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elephants</title>
 </head>
-<nav id="main-nav" role="main-nav">
-    <a href="index.html" class="nav-button"><strong>Home</strong></a>
-    <a href="Lions.html" class="nav-button"><strong>Lions</strong></a>
-    <a href="Elephants.html" class="nav-button"><strong>Elephants</strong></a>
-    <a href="Cheetahs.html" class="nav-button"><strong>Cheetahs</strong></a>
-    <a href="Rhinos.html" class="nav-button"><strong>Rhinos</strong></a>
-    <a href="Giraffes.html" class="nav-button"><strong>Giraffes</strong></a>
-    <a href="Addax.html" class="nav-button"><strong>Addax</strong></a>
+<section class="main-nav">
+    <nav id="main-nav" role="main-nav">
+        <a href="index.html" class="nav-button"><strong>Home</strong></a>
+        <a href="Lions.html" class="nav-button"><strong>Lions</strong></a>
+        <a href="Elephants.html" class="nav-button"><strong>Elephants</strong></a>
+        <a href="Cheetahs.html" class="nav-button"><strong>Cheetahs</strong></a>
+        <a href="Rhinos.html" class="nav-button"><strong>Rhinos</strong></a>
+        <a href="Giraffes.html" class="nav-button"><strong>Giraffes</strong></a>
+        <a href="Addax.html" class="nav-button"><strong>Addax</strong></a>
+</section>
 </nav>
 
 <body>
@@ -115,11 +117,11 @@
         </div>
     </body>
     <section class="footer">
-    <footer> 
-     
-    </footer>
+        <footer>
+
+        </footer>
     </section>
-    
+
     <style>
         body {
             background-color: #FFF0C2;
@@ -137,7 +139,6 @@
             background-color: blue
         }
 
-
         #main-nav>a {
             color: rgb(0, 0, 0);
             background-color: rgb(255, 217, 170);
@@ -146,6 +147,8 @@
             font-size: 2rem;
             text-decoration: none;
             transition: all ease-in-out 500ms;
+            /*and this border*/
+            border: solid 2px #000000;
         }
 
         .content p {
@@ -155,6 +158,21 @@
         }
 
         #main-nav>a {}
+
+        /*I added these to your code on the elephants, cheetah, and Rhino pages. And I put the main nav in a section class called main-nav    -Snacks0515*/
+        #main-nav>a:hover {
+            color: rgb(0, 0, 0);
+            background-color: rgba(255, 188, 65, 0.76);
+        }
+
+        .main-nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
     </style>
     <!-- IN %main nav i want liek teh top part to be centered ;--; solike the top nav bar i want to be centered😡😡✖️✖️❌😡😡😲❌ -->
 
