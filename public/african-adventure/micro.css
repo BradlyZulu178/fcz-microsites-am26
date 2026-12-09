@@ -28,6 +28,7 @@ body {
     margin: 0;
     padding: 0;
 }
+
 /*index.html below*/
 .index .hero {
     width: 100%;
@@ -68,12 +69,14 @@ body {
     align-self: flex-end;
     /*note for later when I have to explain this code: I gave the cards that I wanted on the right an odd number, the odd numbers aren't selected so they stay on the left (the even cards I gave an even number).*/
 }
+
 /*animal cards above*/
 /*useless container that BCbc put in and hasen't told what it does, below*/
 .container {
     padding: 2px 16px;
-/*this container does nothing*/
+    /*this container does nothing*/
 }
+
 /*useless container that BCbc put in and hasen't told what it does, above*/
 
 @media screen and (max-width:1690px) {
@@ -139,4 +142,11 @@ body {
     border: 10px solid rgba(0, 197, 171, 0.756);
     padding: 10px;
     margin: 10px;
+}
+
+/*What centers the content on the page*/
+.fcz-information-container {
+    width: 80%;
+    max-width: 1280px;
+    margin: 0 auto;
 }
