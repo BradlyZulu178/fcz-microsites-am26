@@ -67,7 +67,7 @@ body {
 
 .card:nth-child(even) {
     align-self: flex-end;
-    /*note for later when I have to explain this code: I gave the cards that I wanted on the right an odd number, the odd numbers aren't selected so they stay on the left (the even cards I gave an even number).*/
+    /*note for later when I have to explain this code: I gave the cards that I wanted on the left an odd number, the odd numbers aren't selected so they stay on the left (the even cards I gave an even number).*/
 }
 
 /*animal cards above*/
