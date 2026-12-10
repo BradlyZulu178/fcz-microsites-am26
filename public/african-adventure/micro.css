@@ -76,7 +76,6 @@ body {
     padding: 2px 16px;
     /*this container does nothing*/
 }
-
 /*useless container that BCbc put in and hasen't told what it does, above*/
 
 @media screen and (max-width:1690px) {
@@ -129,17 +128,17 @@ body {
 
 /*box that text goes in, pages it currently includes: Lions, Addax, and Giraffes*/
 .content p {
-    background-color: rgb(0, 204, 255);
+    background-color: rgb(124, 229, 255);
     width: 1, 000px;
-    border: 10px solid rgba(0, 197, 171, 0.756);
+    border: 3px solid rgb(16, 161, 210);
     padding: 10px;
     margin: 10px;
 }
 
 .list li {
-    background-color: rgb(0, 204, 255);
+    background-color: rgb(124, 229, 255);
     width: 200px;
-    border: 10px solid rgba(0, 197, 171, 0.756);
+    border: 3px solid rgb(16, 161, 210);
     padding: 10px;
     margin: 10px;
 }
