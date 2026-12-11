@@ -148,15 +148,6 @@ body {
 
 
 
-@media screen and (max-width:1024px) {
-  body {
-  background-color:  rgba(255, 217, 170, 0.715);
-}
-
-@media screen and (max-width:520px) {
-  body {
-  background-color:  rgba(255, 217, 170, 0.396);
-}
 
 
 .flex-container {
@@ -168,33 +159,21 @@ body {
 }
 
 
-[class^"=box"]:not(.full) {
-width: calc(97%/2);
+@media (min-width: 600px) {
+  .main-nav {grid-area: 1 / span 6;}
+  .fcz-information-container {grid-area: 2 / span 1;}
+  .fcz-header-container {grid-area: 2 / span 4;}
+  .fcz-main-nav {grid-area: 3 / span 6;}
+  .Map-distribution {grid-area: 4 / span 6;}
+   .list {grid-area: 4 / span 6;}
 }
 
-[class^"=box"]:last-of-type {
-width: 98%;
-}
+@media (min-width: 768px) {
+  .main-nav {grid-area: 1 / span 6;}
+  .fcz-information-container {grid-area: 2 / span 1;}
+  .fcz-header-container {grid-area: 2 / span 4;}
+  .fcz-main-nav {grid-area: 2 / span 1;}
+  .Map-distribution {grid-area: 3 / span 6;}
+    .list {grid-area: 3 / span 6;}
 
-.flex-container {
-  height: fit-content;
-}
-
-
-.main-nav {
-  max-width: 1024px;
-  width: calc(97%/2);
-  height: fit-content;
-display: flexbox;
-
-}
-
-.main-nav {
-    max-width: 520px;
-      width: calc(98%/2);
-        height: fit-content;
-}
-
-[class^"=box"]:not(.full) {
-width: calc(97%/2);
 }
